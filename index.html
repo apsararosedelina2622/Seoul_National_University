@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Seoul National University</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Favicons -->
+  <link href="./assets/img/logo.png" rel="icon">
+  
+  <!-- <link href="" rel="apple-touch-icon"> -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <img src="./assets/img/logo.png" alt="">
+        <h1 class="sitename">SNU</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">SNU Services</a></li>
+          <li><a href="#portfolio">SNU Portfolio</a></li>
+          <li><a href="#team"> SNU Team</a></li>
+          <li><a href="#pricing">Campus Life</a></li>
+          <li class="dropdown"><a href="#"><span>Acadamics</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Programs</a></li>
+              <li class="dropdown"><a href="#"><span>Acadamic Resources</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Graduation</a></li>
+                  <li><a href="#">Scolarships</a></li>
+                  <li><a href="#">Certificates</a></li>
+                  <li><a href="#">Calendar</a></li>
+                  <li><a href="#">Domestic Exchange</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Acadamic Records</a></li>
+              <li><a href="#">Curriclum</a></li>
+              <li><a href="#">Services for Students</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="#login" data-toggle="modal">Login</a>
+
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="modal fade" id="login">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>SNU Student Login</h2>
+                    <h2 data-dismiss="modal" class="modal-title">&times;</h2>
+                </div>
+                <div class="modal-body">
+                    <form>
+                    <div class="form-group">
+                    <label for="exampleInputEmail1">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
+                    </div>
+                    <div class="form-group">
+                    <label for="exampleInputPassword1">Student I'D</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="SNU Student I'D">
+                    </div>
+                    <div class="form-group form-check">
+                    </div>
+                    </form>
+                    <div class="modal-footer">
+                        <button type="submit" class="btn">Submit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center" data-aos="zoom-out">
+            <h1>Seoul National University</h1>
+            <p>Seoul National University is one of the top universities in Seoul, South Korea.</p>
+            <div class="d-flex">
+              <a href="#reg" class="btn-get-started" data-toggle="modal">Registration</a>
+
+                
+              <a href="https://www.youtube.com/watch?v=8Rgn-TskeQI" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch Video</span></a>
+            </div>
+          </div>
+
+          <div class="modal fade" id="reg">
+            <div class="modal-dialog modal-xl modal-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title">SNU Student Registration</h2>
+                        <h2 data-dismiss="modal" class="modal-title">&times;</h2>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-lg-6 form-group">
+                                <div class="input-group">
+                                <div class="input-group-prepend">
+                                <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-user"></i></span>
+                                </div>
+                                <input type="text" class="form-control" placeholder="Student Name">
+                                </div>
+                            </div>
+                            <div class="col-lg-6 form-group">
+                              <div class="input-group">
+                                  <div class="input-group-prepend">
+                                      <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-user"></i></i></span>
+                                  </div>
+                                  <input type="text" class="form-control" placeholder="Family Name">
+                              </div>
+                            </div>
+                            <div class="col-lg-6 form-group">
+                              <div class="input-group">
+                                  <div class="input-group-prepend">
+                                      <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-user"></i></i></span>
+                                  </div>
+                                  <input type="text" class="form-control" placeholder="Father Name">
+                              </div>
+                            </div>
+                            <div class="col-lg-6 form-group">
+                              <div class="input-group">
+                                  <div class="input-group-prepend">
+                                      <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-user"></i></i></span>
+                                  </div>
+                                  <input type="text" class="form-control" placeholder="Mother Name">
+                              </div>
+                            </div>  
+                            <div class="col-lg-6 form-group">
+                              <div class="input-group">
+                                  <div class="input-group-prepend">
+                                      <span class="input-group-text" id="basic-addon1">DOB</span>
+                                  </div>
+                                  <input type="date" class="form-control" placeholder="Date of Birth">
+                              </div>
+                            </div>
+                            <div class="col-lg-6 form-group">
+                              <div class="input-group">
+                                  <div class="input-group-prepend">
+                                      <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-key"></i></i></span>
+                                  </div>
+                                  <input type="number" class="form-control" placeholder="K-Identity card No">
+                              </div>
+                            </div>
+                            <div class="col-lg-6 form-group">
+                                <div class="input-group">
+                                <div class="input-group-prepend">
+                                <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-user"></i></span>
+                                </div>
+                                <input type="number" class="form-control" placeholder="Age">
+                                </div>
+                            </div>
+                            <div class="col-lg-6 form-group">
+                                <div class="input-group">
+                                <div class="input-group-prepend">
+                                <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-envelope"></i></span>
+                                </div>
+                                <input type="email" class="form-control" placeholder="Email-ID">
+                                </div>
+                            </div>
+                            <div class="col-lg-6 form-group">
+                              <div class="input-group">
+                              <div class="input-group-prepend">
+                              <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-phone"></i></span>
+                              </div>
+                              <input type="number" class="form-control" placeholder="Mobile No">
+                              </div>
+                            </div>
+                            <div class="col-lg-6 form-group">
+                                <div class="input-group">
+                                <div class="input-group-prepend">
+                                <span class="input-group-text" id="basic-addon1"><i class="fa-solid fa-home"></i></span>
+                                </div>
+                                <input type="text" class="form-control" placeholder="Address">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="submit" class="btn">Register</button>
+                    </div>
+                </div>
+            </div>  
+        </div>
+
+          <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="200">
+            <img src="https://media.istockphoto.com/id/2202732356/video/aerial-view-seoul-national-university.jpg?s=640x640&k=20&c=ghELR2ffo5dxPQSAwNuaPA6oHIaMEXapg8ry89anbe0=" class="img-fluid animated" alt="" >
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Us</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <p>
+              Seoul National University (SNU), established in 1946, is South Korea's premier public university, located in Seoul. Known for its academic excellence, SNU offers a wide range of undergraduate, graduate, and professional programs across 16 colleges, one graduate school, and nine professional schools, with strengths in engineering, natural sciences, social sciences, and humanities. The university's main campus is in Gwanak, with additional campuses in Jongno and Pyeongchang. 
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-circle"></i> <span>Main Campus: The Gwanak campus, located in the southern part of Seoul, is the largest and serves as the main campus.</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>Research Institutes: SNU is home to numerous research institutes and centers, promoting interdisciplinary research and innovation.</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>Popular Programs: The university is particularly renowned for its programs in engineering, natural sciences, social sciences, and humanities.</span></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <p>SNU is a hub for cutting-edge research, housing numerous institutes and centers, and fostering global partnerships that enhance its multicultural academic environment. Highly competitive in admissions, SNU boasts a significant number of international students and has produced many prominent alumni, including former presidents and business leaders. Consistently ranked as the top university in South Korea and highly placed globally, SNU is renowned for its extensive libraries, state-of-the-art facilities, and contributions to various fields of research. </p>
+            <a href="#" class="read-more"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /About Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="section why-us light-background" data-builder="section">
+
+      <div class="container-fluid">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-7 d-flex flex-column justify-content-center order-2 order-lg-1">
+
+            <div class="content px-xl-5" data-aos="fade-up" data-aos-delay="100">
+              <h3><span>NEWS &nbsp;</span><strong>Mentoring Programs at SNU</strong></h3>
+              <p>
+                Campus Mentoring Program (CMP) and the School-Life Mentoring Program (SMP). CMP is an on-campus program that connects freshmen at SNU with returning students in a mentor-and-mentee relationship.
+              </p>
+            </div>
+
+            <div class="faq-container px-xl-5" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="faq-item faq-active">
+
+                <h3><span>01</span> Facilities</h3>
+                <div class="faq-content">
+                  <p>Laboratories and Centers: SNU is equipped with state-of-the-art laboratories and research centers, supporting cutting-edge research and development.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span>02</span>International Collaboration</h3>
+                <div class="faq-content">
+                  <p>Global Partnerships: SNU has partnerships with numerous universities and institutions worldwide, facilitating student exchange programs, joint research, and academic collaboration.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span>03</span> Rankings</h3>
+                <div class="faq-content">
+                  <p>International: It is also highly ranked globally, frequently appearing in the top 100 of major global university rankings.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2 why-us-img">
+            <img src="assets/img/news.png" class="img-fluid" alt="" data-aos="zoom-in" data-aos-delay="100">
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- Why Us Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+
+          <div class="col-lg-6 d-flex align-items-center">
+            <img src="assets/img/skills.png" class="img-fluid" alt="">
+          </div>
+
+          <div class="col-lg-6 pt-4 pt-lg-0 content">
+
+            <h3>SNU BY THE NUMBERS</h3>
+            <p class="fst-italic">
+              5,167,016 Books, 2,933 Periodicals & Newspapers and 79,869 Non-book Materials
+            </p>
+
+            <div class="skills-content skills-animation">
+
+              <div class="progress">
+                <span class="skill"><span>Library Holdings</span> <i class="val">5,167,016</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Students</span> <i class="val">30,864</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Faculty</span> <i class="val">6,082</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Colleges &
+                  Schools</span> <i class="val">27</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Skills Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>SNU Services</h2>
+        <p>Seoul National University (SNU) offers a wide array of services to support its students, faculty, and staff. </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-activity icon"></i></div>
+              <h4><a href="" class="stretched-link">Academic Services</a></h4>
+              <p>Libraries: SNU has several libraries, including the main library, which provide extensive collections of books, journals, digital resources, and study spaces.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-bounding-box-circles icon"></i></div>
+              <h4><a href="" class="stretched-link">Student Services</a></h4>
+              <p>Counseling: Professional counseling services are available to help students with personal, academic, and career-related issues.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-broadcast icon"></i></div>
+              <h4><a href="" class="stretched-link">International Services</a></h4>
+              <p>Office of International Affairs: This office assists international students with admissions, visa issues, and provides orientation and support services.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-calendar4-week icon"></i></div>
+              <h4><a href="" class="stretched-link">Career Services</a></h4>
+              <p>Career Development Center: Offers career counseling, job search assistance, internships, and job placement services.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Services Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <img src="assets/img/cta-bg.png" alt="">
+
+      <div class="container">
+
+        <div class="row" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-9 text-center text-xl-start">
+            <h3>Call To Action</h3>
+            <p>A "call to action" (CTA) is a prompt in marketing and advertising designed to elicit an immediate response from the audience, such as clicking a button, signing up for a newsletter, or making a purchase, and is characterized by clarity, urgency, a clear value proposition, high visibility, actionable language, and standout design.</p>
+          </div>
+          <div class="col-xl-3 cta-btn-container text-center">
+            <a class="cta-btn align-middle" href="#">Call To Action</a>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Call To Action Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>SNU Portfolio</h2>
+        <p>A portfolio is a collection of work that demonstrates a person's skills, experiences, and accomplishments in a specific field. It is commonly used by professionals such as artists, designers, writers, photographers, and students to showcase their best work to potential employers, clients, or educational institutions. </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-app">Fine Arts</li>
+            <li data-filter=".filter-product">Art Museum</li>
+            <li data-filter=".filter-branding">Painting</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/masonry-portfolio/1p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Fine Arts</h4>
+                <p>Seoul National University, Fine Arts</p>
+                <a href="assets/img/masonry-portfolio/1p.png" title="Fine Arts" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/masonry-portfolio/5p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Art Museum </h4>
+                <p>Seoul National University, Art Museum</p>
+                <a href="assets/img/masonry-portfolio/5p.png" title="Art Museum" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="assets/img/masonry-portfolio/6p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Art Museum </h4>
+                <p>Seoul National University, Art Museum</p>
+                <a href="assets/img/masonry-portfolio/6p.png" title="Art Museum" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/masonry-portfolio/2p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Fine Atrs</h4>
+                <p>Seoul National University, Fine Atrs</p>
+                <a href="assets/img/masonry-portfolio/2p.png" title="Fine Atrs" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/masonry-portfolio/4p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Art Museum </h4>
+                <p>Seoul National University, Art Museum</p>
+                <a href="assets/img/masonry-portfolio/4p.png" title="Art Museum" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="assets/img/masonry-portfolio/8p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Painting</h4>
+                <p>Seoul National University, Painting</p>
+                <a href="assets/img/masonry-portfolio/8p.png" title="Painting" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/masonry-portfolio/3p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Fine Atrs</h4>
+                <p>Seoul National University, Fine Atrs</p>
+                <a href="assets/img/masonry-portfolio/3p.png" title="Fine Atrs" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/masonry-portfolio/7p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Painting</h4>
+                <p>Seoul National University, Painting</p>
+                <a href="assets/img/masonry-portfolio/7p.png" title="Painting" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="assets/img/masonry-portfolio/9p.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Painting</h4>
+                <p>Seoul National University, Painting</p>
+                <a href="assets/img/masonry-portfolio/9p.png" title="Painting" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Portfolio Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>SNU Team</h2>
+        <p>A team is a group of individuals who come together to achieve a common goal. Teams can be found in various contexts such as workplaces, sports, academic projects, and community organizations. </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/team/tae.png" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Kim Taehyung</h4>
+                <span>Chief Executive Officer</span>
+                <p>A Chief Executive Officer (CEO) is the highest-ranking executive in a company, setting the company's strategic direction.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/team/jk.png" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Jeon Jungkook</h4>
+                <span>Product Manager</span>
+                <p>A Product Manager (PM) is responsible for overseeing the development and lifecycle of a product from conception to launch and beyond.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/team/jimin.png" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Park Jimin</h4>
+                <span>CTO</span>
+                <p>A Chief Technology Officer (CTO) is a senior executive responsible for overseeing the technological direction and innovation within an organization.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/team/suga.png" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Min Yoongi</h4>
+                <span>Accountant</span>
+                <p>An accountant is a financial professional responsible for recording, analyzing, and reporting financial transactions for individuals, organizations, or businesses.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Team Section -->
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Campus Life</h2>
+        <p>Seoul National University (SNU) offers a vibrant and diverse campus life, catering to a wide range of interests and activities for students. </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="pricing-item featured">
+              <h3>Academic Environment</h3>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>Excellence in Education</span></li>
+                <li><i class="bi bi-check"></i> <span>Faculty Expertise</span></li>
+                <li><i class="bi bi-check"></i> <span>Research Opportunities</span></li>
+                <li><i class="bi bi-check"></i> <span>Commitment to Continuous Improvement</span></li>
+                <li><i class="bi bi-check"></i> <span>Innovative Teaching Methods</span></li>
+              </ul>
+              <a href="#" class="buy-btn">View More...</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="pricing-item featured">
+              <h3>Campus Culture</h3>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>Engagement in Social and Community Service</span></li>
+                <li><i class="bi bi-check"></i> <span>Innovative and Entrepreneurial Spirit</span></li>
+                <li><i class="bi bi-check"></i> <span>Campus Facilities and Green Spaces</span></li>
+                <li><i class="bi bi-check"></i> <span>Student Governance and Representation</span></li>
+                <li><i class="bi bi-check"></i> <span>Diverse Student Community</span></li>
+              </ul>
+              <a href="#" class="buy-btn">View More...</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="pricing-item featured">
+              <h3>Facilities and Services</h3>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>IT and Computing Services</span></li>
+                <li><i class="bi bi-check"></i> <span>Cultural and Recreational Facilities</span></li>
+                <li><i class="bi bi-check"></i> <span>Transportation and Accessibility</span></li>
+                <li><i class="bi bi-check"></i> <span>International Support Services</span></li>
+                <li><i class="bi bi-check"></i> <span>Health and Wellness</span></li>
+              </ul>
+              <a href="#" class="buy-btn">View More...</a>
+            </div>
+          </div>
+          <!-- End Pricing Item -->
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Pricing Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Testimonials of SNU</h2>
+        <p>Seoul National University (SNU) is managed and operated by a team of dedicated officials and administrative staff who ensure the institution runs smoothly and effectively.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/5.png" class="testimonial-img" alt="">
+                <h3>Kim Soo Hyun</h3>
+                <h4>Ceo &amp; Founder</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Seoul National University (SNU) does not have a CEO as it is an educational institution and not a corporation. However, the equivalent role in terms of leadership and executive management would be the President of the University.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/3.png" class="testimonial-img" alt="">
+                <h3>Kim Seok-jin</h3>
+                <h4>Designer</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>A designer at Seoul National University (SNU) typically refers to professionals involved in various aspects of design, such as graphic design, industrial design, architectural design, and digital media design.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/2.png" class="testimonial-img" alt="">
+                <h3>Kim Namjoon</h3>
+                <h4>Store Owner</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>A store owner at or near Seoul National University (SNU) typically runs a business that caters to the needs of students, faculty, and staff. These businesses can range from bookstores and cafes to convenience stores and specialty shops. </span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/1.png" class="testimonial-img" alt="">
+                <h3>Byeon Woo-seok</h3>
+                <h4>Freelancer</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>A freelancer at or around Seoul National University (SNU) could be a professional offering various services independently rather than being employed by a single organization.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/4.png" class="testimonial-img" alt="">
+                <h3>Jung Hoseok</h3>
+                <h4>Entrepreneur</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>An entrepreneur associated with or operating near Seoul National University (SNU) leverages opportunities within the university community to create and grow a business venture.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Testimonials Section -->
+
+    <!-- Faq 2 Section -->
+    <section id="faq-2" class="faq-2 section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Frequently Asked Questions About SNU</h2>
+        <p>Here are some frequently asked questions (FAQs) for various aspects related to Seoul National University (SNU), including admissions, campus life, academics, and services:</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-10">
+
+            <div class="faq-container">
+
+              <div class="faq-item faq-active" data-aos="fade-up" data-aos-delay="200">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3> How can I apply to Seoul National University as an international student?</h3>
+                <div class="faq-content">
+                  <p>You can apply through the SNU Office of Admissions. Detailed application procedures, requirements, and deadlines are available on the SNU admissions website.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What extracurricular activities are available at SNU?</h3>
+                <div class="faq-content">
+                  <p>SNU offers a wide range of extracurricular activities, including student clubs, sports teams, cultural organizations, and volunteer opportunities.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What academic programs are offered at SNU?</h3>
+                <div class="faq-content">
+                  <p>SNU offers undergraduate, graduate, and professional programs across various fields, including natural sciences, engineering, humanities, social sciences, and business.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What support is available for international students?</h3>
+                <div class="faq-content">
+                  <p> The SNU Office of International Affairs offers various support services for international students, including orientation programs, language courses, and cultural integration activities.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3> How can I get involved in campus events and activities?</h3>
+                <div class="faq-content">
+                  <p>Information about campus events and activities is regularly updated on the SNU website, student portals, and bulletin boards around the campus. Students can join various clubs and organizations to get involved.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Faq 2 Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Contact information for various departments and services at Seoul National University (SNU)</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-5">
+
+            <div class="info-wrap">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Address</h3>
+                  <p> 1 Gwanak-ro, Gwanak-gu, Seoul, South Korea</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Call Us</h3>
+                  <p> +82 2-880-5114</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email Us</h3>
+                  <p>snuinfo@snu.ac.kr</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12667.304559981774!2d126.9571988!3d37.4648267!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357c9fe8a0a1e2a5%3A0xa1e2eebc04f0c5e7!2sSeoul%20National%20University%20(SNU)%2C%20Gwanak%20Campus!5e0!3m2!1sen!2sin!4v1720873724772!5m2!1sen!2sin" width="100%" height="270px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <label for="name-field" class="pb-2">Your Name</label>
+                  <input type="text" name="name" id="name-field" class="form-control" required="">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email-field" class="pb-2">Your Email</label>
+                  <input type="email" class="form-control" name="email" id="email-field" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <label for="subject-field" class="pb-2">Subject</label>
+                  <input type="text" class="form-control" name="subject" id="subject-field" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <label for="message-field" class="pb-2">Message</label>
+                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-6">
+            <h4>Join Our Newsletter</h4>
+            <p>To join newsletters or receive updates from Seoul National University (SNU), you typically need to visit their official website and look for a section related to newsletters, subscriptions, or news updates.</p>
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="d-flex align-items-center">
+            <span class="sitename">SNU</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>1 Gwanak-ro, Gwanak-gu</p>
+            <p>Seoul, South Korea</p>
+            <p class="mt-3"><strong>Phone:</strong> <span> +82 2-880-5114</span></p>
+            <p><strong>Email:</strong> <span>snuinfo@snu.ac.kr</span></p>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Home</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">About us</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">SNU Services</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">SNU Teams</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>SNU Campus</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Gwanak Main Campus</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Yeongeon Medical Campus</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Pyeongchang Campus</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4>Follow Us</h4>
+          <p>To follow Seoul National University (SNU) on social media and stay updated with their latest news, events, and activities, you can visit their official social media profiles. Here are some common platforms where SNU maintains an active presence</p>
+          <div class="social-links d-flex">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">SNU</strong> <span> Seoul National University</span></p>
+      <div class="credits">
+        Crafted By Apsara Rose Delina
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
