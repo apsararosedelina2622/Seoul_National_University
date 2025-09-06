@@ -888,7 +888,6 @@ section,
 }
 
 .hero .btn-watch-video {
-  /* font-size: 16px; */
   transition: 0.5s;
   margin-left: 25px;
   color: var(--default-color);
@@ -900,7 +899,7 @@ section,
 
 .hero .btn-watch-video i {
   color: var(--contrast-color);
-  font-size: 32px;
+  font-size: 24px;
   transition: 0.3s;
   line-height: 0;
   margin-right: 8px;
@@ -922,9 +921,14 @@ section,
     margin-bottom: 30px;
   }
 
-  .hero .btn-get-started,
+  .hero .btn-get-started{
+    font-size: 13px;
+  }
   .hero .btn-watch-video {
     font-size: 13px;
+    margin-top: 10px;
+    margin-left: 0px;
+    width: fit-content;
   }
 }
 
